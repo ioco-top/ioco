@@ -83,11 +83,9 @@ CCTV-4K,udp://239.111.205.38:5140
 王晶,https://lunbo.ottiptv.cc/huya/11602058
 黄渤,https://lunbo.ottiptv.cc/huya/11352876
 徐克,https://lunbo.ottiptv.cc/huya/11352909
-徐峥,https://lunbo.ottiptv.cc/huya/11602043
 强森,https://lunbo.ottiptv.cc/huya/21059581
 贺岁,https://lunbo.ottiptv.cc/huya/11601971
 喜剧,https://lunbo.ottiptv.cc/huya/11352877
-港片,https://lunbo.ottiptv.cc/huya/11602043
 亮剑,https://free.ottiptv.cc/yy/1356043643
 征服,https://lunbo.ottiptv.cc/huya/11601970
 渗透,https://lunbo.ottiptv.cc/huya/30080244
