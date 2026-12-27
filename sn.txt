@@ -101,11 +101,9 @@ CCTV-4K,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227140/index.m3u8
 王晶,https://lunbo.ottiptv.cc/huya/11602058
 黄渤,https://lunbo.ottiptv.cc/huya/11352876
 徐克,https://lunbo.ottiptv.cc/huya/11352909
-徐峥,https://lunbo.ottiptv.cc/huya/11602043
 强森,https://lunbo.ottiptv.cc/huya/21059581
 贺岁,https://lunbo.ottiptv.cc/huya/11601971
 喜剧,https://lunbo.ottiptv.cc/huya/11352877
-港片,https://lunbo.ottiptv.cc/huya/11602043
 亮剑,https://free.ottiptv.cc/yy/1356043643
 征服,https://lunbo.ottiptv.cc/huya/11601970
 渗透,https://lunbo.ottiptv.cc/huya/30080244
@@ -136,7 +134,7 @@ CCTV-4K,http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221227140/index.m3u8
 好先生,https://lunbo.ottiptv.cc/huya/11602088
 鹿鼎记,https://lunbo.ottiptv.cc/huya/23650774
 鹿鼎记,https://lunbo.ottiptv.cc/yy/28265277
-鹿鼎记,https://lunbo.ottiptv.cc/yy/1356043609
+鹿鼎记,https://lunbo.ottiptv.cc/yy/1382704650
 封神榜,https://lunbo.ottiptv.cc/huya/29465849
 寻秦记,https://lunbo.ottiptv.cc/yy/1382749900
 天龙八部,https://lunbo.ottiptv.cc/yy/1351814644
